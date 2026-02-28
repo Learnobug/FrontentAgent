@@ -1,0 +1,33 @@
+<div id="frontman-sidebar">
+  <div id="fm-header">
+    <span id="fm-header-title">Frontman</span>
+    <button id="fm-collapse" title="Collapse">◀</button>
+  </div>
+  <div id="fm-status">No element selected</div>
+  <div id="fm-messages"></div>
+  <div id="fm-preview">
+    <div class="fm-preview-label">Preview</div>
+    <pre id="fm-preview-content"></pre>
+    <div id="fm-preview-actions">
+      <button id="fm-apply">Apply</button>
+      <button id="fm-reject">Reject</button>
+    </div>
+  </div>
+  <div id="fm-save-section" style="display: none;">
+    <div class="fm-preview-label">Save to source</div>
+    <input type="text" id="fm-file-path" placeholder="e.g. app/page.tsx or components/Grid.tsx" />
+    <label class="fm-checkbox"><input type="checkbox" id="fm-convert-jsx" checked /> Convert to JSX (class→className)</label>
+    <div id="fm-save-actions">
+      <button id="fm-save-btn">Save to file</button>
+      <button id="fm-pr-btn">Create PR</button>
+    </div>
+  </div>
+  <div id="fm-footer">
+    <div id="fm-actions-row">
+      <button id="fm-select">Select Element</button>
+      <button id="fm-select-parent" title="For grid, flex, layout changes">Parent</button>
+    </div>
+    <input type="text" id="fm-input" placeholder="Describe changes (e.g. change to 3 columns)..." />
+    <button id="fm-send">Send</button>
+  </div>
+</div>
